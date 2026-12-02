@@ -28,8 +28,8 @@
         "classTypes": [
             "striking"
         ],
-        "startTime": "6:00 PM",
-        "endTime": "7:00 PM",
+        "startTime": "7:00 PM",
+        "endTime": "8:00 PM",
         "inviteOnly": true
     },
     {
@@ -129,8 +129,8 @@
         "classTypes": [
             "conditioning"
         ],
-        "startTime": "6:00 PM",
-        "endTime": "7:00 PM"
+        "startTime": "5:00 PM",
+        "endTime": "6:00 PM"
     },
     {
         "id": "13",
@@ -174,7 +174,7 @@
     },
     {
         "id": "17",
-        "className": "Boxing Sparring Group 1",
+        "className": "Boxing Technique",
         "classDay": "Wednesday",
         "classTypes": [
             "striking"
@@ -184,7 +184,7 @@
     },
     {
         "id": "18",
-        "className": "Boxing Sparring Group 2",
+        "className": "Boxing Sparring",
         "classDay": "Wednesday",
         "classTypes": [
             "striking"
@@ -250,8 +250,8 @@
         "classTypes": [
             "grappling"
         ],
-        "startTime": "5:30 PM",
-        "endTime": "6:30 PM"
+        "startTime": "5:00 PM",
+        "endTime": "6:00 PM"
     },
     {
         "id": "25",
@@ -260,8 +260,8 @@
         "classTypes": [
             "grappling"
         ],
-        "startTime": "5:30 PM",
-        "endTime": "6:30 PM"
+        "startTime": "5:00 PM",
+        "endTime": "6:00 PM"
     },
     {
         "id": "26",
@@ -275,13 +275,13 @@
     },
     {
         "id": "27",
-        "className": "Muay Thai/Kickboxing",
+        "className": "Muay Thai/Kickboxing Fundamentals",
         "classDay": "Friday",
         "classTypes": [
             "striking"
         ],
-        "startTime": "5:00 PM",
-        "endTime": "6:30 PM"
+        "startTime": "6:00 PM",
+        "endTime": "7:00 PM"
     },
     {
         "id": "28",
@@ -496,7 +496,7 @@
         "startTime": "8:00 PM",
         "endTime": "9:00 PM"
     },
-        {
+    {
         "id": "52",
         "className": "Strength & Conditioning",
         "classDay": "Tuesday",
@@ -505,5 +505,15 @@
         ],
         "startTime": "7:00 PM",
         "endTime": "8:00 PM"
+    },
+    {
+        "id": "53",
+        "className": "Muay Thai/Kickboxing Fundamentals",
+        "classDay": "Wednesday",
+        "classTypes": [
+            "striking"
+        ],
+        "startTime": "6:00 PM",
+        "endTime": "7:00 PM"
     }
 ]
